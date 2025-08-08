@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>The Gilded Quill</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>The Gilded Quill</h1>
+    <p class="tagline">Where modern thought meets ancient elegance</p>
+    <nav>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Scroll & Quill</a></li>
+        <li><a href="#">The Ledger</a></li>
+        <li><a href="#">The Round Table</a></li>
+        <li><a href="#">About</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="blog-post">
+      <h2>📜 In Defense of the Liberal Arts</h2>
+      <p class="date">August 7, 2025</p>
+      <p>
+        As modern society drifts further into metrics and machines, we pause to consider the ancient value of rhetoric, logic, and the pursuit of wisdom...
+      </p>
+      <a href="#" class="read-more">Read More →</a>
+    </section>
+
+    <section class="blog-post">
+      <h2>🏰 Why History Still Matters</h2>
+      <p class="date">August 4, 2025</p>
+      <p>
+        They say history repeats itself—but only for those who forget it. Here we trace echoes of medieval politics in today’s global stage...
+      </p>
+      <a href="#" class="read-more">Read More →</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 The Gilded Quill. All rights reserved.</p>
+  </footer>
+</body>
+</html>
